@@ -64,7 +64,7 @@ const projects = [
     title: 'HVAC Warehouse',
     year: 'Feb 2025 – Present',
     summary: 'E‑commerce platform for purchasing HVAC products with admin for listings, inventory, orders, and ops oversight.',
-    link: 'https://dev.hvacwarehouse.com.au/',
+    link: 'https://hvacwarehouse.com.au/',
     image: 'hvac.webp'
   },
   {
@@ -78,7 +78,7 @@ const projects = [
     title: 'UPC',
     year: 'Sep 2024 – Mar 2025',
     summary: 'Dynamic search/filtering for product discovery and streamlined browsing with accurate information control.',
-    link: 'http://dev.unitechmeter.com/',
+    link: 'http://unitechmeter.com/',
     image: 'upc.webp'
   },
   {
